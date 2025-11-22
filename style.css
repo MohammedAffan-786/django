@@ -1,8 +1,10 @@
 .container{
-    background-color:grey;
+    background-color:greenyellow;
     text-align:center;
+    border-radius:20px
 
 }
 h1{
     color:darkblue;
+    font-style:italic;
 }
